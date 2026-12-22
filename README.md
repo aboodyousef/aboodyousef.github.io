@@ -19,6 +19,14 @@ npm run preview
 
 Every push to `main` builds the static site and deploys it with GitHub Actions.
 
+## Organic growth reporting
+
+The manual, read-only GitHub traffic report uses the authenticated GitHub CLI:
+[measurement notes and KPI definitions](docs/growth-measurement.md) ·
+[PowerShell report script](scripts/report-github-traffic.ps1).
+The site does not install analytics trackers; GitHub repository traffic is not
+counted as GitHub Pages visitor analytics.
+
 ## Project content
 
 The project cards describe capabilities present in the public repositories'
