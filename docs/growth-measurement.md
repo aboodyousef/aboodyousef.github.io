@@ -43,9 +43,9 @@ Take snapshots on the same weekday and compare with the previous report:
    intent or separate owner/development activity.
 4. **Community growth:** record follower and star count changes, but set no
    quota and never use reciprocal or incentivized engagement.
-5. **Professional content:** aim for one useful, original LinkedIn post per
-   week, only after Abdallah approves and publishes it. Track the post URL,
-   date, and genuine replies manually; do not automate engagement.
+5. **Professional content:** aim for one or two useful, original LinkedIn
+   posts per week, only after Abdallah approves and publishes them. Track each
+   post URL, date, and genuine replies manually; do not automate engagement.
 6. **Site quality:** keep every deployment green and verify that the canonical
    URL, sitemap, robots file, and social preview remain reachable after changes.
 
