@@ -7,7 +7,7 @@ export default function HeroSection() {
       <div className="hero-copy">
         <p className="focus-badge">
           <span className="focus-dot" aria-hidden="true" />
-          Mobile-first software engineering
+          Open to Work · Local &amp; remote software engineering opportunities
         </p>
         <p className="hero-location">
           <Icon name="location" /> Amman, Jordan
@@ -19,8 +19,9 @@ export default function HeroSection() {
         </h1>
         <p className="hero-role">Software Engineer</p>
         <p className="hero-specialties">
-          Mobile Development <span aria-hidden="true">|</span> Software Architecture
-          <span aria-hidden="true"> | </span> Cloud Services
+          Mobile Development <span aria-hidden="true">|</span> Cloud Computing
+          <span aria-hidden="true"> | </span> Software Architecture
+          <span aria-hidden="true"> | </span> AI Integration
         </p>
         <p className="hero-summary">
           Focused on user-centered mobile apps and thoughtful software design,
