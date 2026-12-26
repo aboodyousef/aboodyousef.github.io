@@ -15,7 +15,45 @@ export const navigation = [
   { href: "#skills", label: "Skills" },
   { href: "#projects", label: "Projects" },
   { href: "#education", label: "Education" },
+  { href: "#certifications", label: "Certifications" },
   { href: "#contact", label: "Contact" },
+];
+
+export type Certification = {
+  id: string;
+  title: string;
+  issuer: string;
+  platform: string;
+  type: string;
+  completedCourses?: number;
+  issueDate: string;
+  issueDateISO: string;
+  credentialId: string;
+  verificationUrl: string;
+  skills: string[];
+};
+
+export const certifications: Certification[] = [
+  {
+    id: "google-ai-essentials",
+    title: "Google AI Essentials",
+    issuer: "Google",
+    platform: "Coursera",
+    type: "Specialization Certificate",
+    completedCourses: 5,
+    issueDate: "December 26, 2026",
+    issueDateISO: "2026-12-26",
+    credentialId: "FD2QJF54NAXA",
+    verificationUrl: "https://coursera.org/verify/specialization/FD2QJF54NAXA",
+    skills: [
+      "Artificial Intelligence",
+      "Generative AI",
+      "Prompt Engineering",
+      "Large Language Models",
+      "Responsible AI",
+      "AI Productivity",
+    ],
+  },
 ];
 
 export const experience = [

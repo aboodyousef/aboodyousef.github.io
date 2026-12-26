@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import AboutSection from "./components/AboutSection";
+import CertificationsSection from "./components/CertificationsSection";
 import ContactSection from "./components/ContactSection";
 import EducationSection from "./components/EducationSection";
 import ExperienceSection from "./components/ExperienceSection";
@@ -52,6 +53,7 @@ export default function App() {
         <SkillsSection />
         <ProjectsSection />
         <EducationSection />
+        <CertificationsSection />
         <ContactSection />
       </main>
       <SiteFooter />
